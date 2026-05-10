@@ -94,9 +94,9 @@ Internal-to-external NAT mapping during the experiment:
 
 | Container | Internal IP / Port | External (UMD-assigned) |
 |-----------|---------------------|-------------------------|
-| Admin | `172.20.0.2:1026` | `128.8.238.XXX` |
-| Guest | `172.20.0.3:1024` | `128.8.238.XXX` |
-| User | `172.20.0.4:1025` | `128.8.238.XXX` |
+| Admin | `172.20.0.2:1026` | `XXX.XXX.XXX.XXX` |
+| Guest | `172.20.0.3:1024` | `XXX.XXX.XXX.XXX` |
+| User | `172.20.0.4:1025` | `XXX.XXX.XXX.XXX` |
 
 > Public IPs redacted in this version. The honeypots are no longer deployed.
 
